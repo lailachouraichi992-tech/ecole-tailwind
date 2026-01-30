@@ -1,0 +1,32 @@
+
+.container-1 {
+    color: black;
+    text-align: center;
+    font-size: 20PX;
+    margin-top: 20PX;
+    margin-left: 400PX;
+        float: inline-end;
+
+
+    
+        display: inline-flex;
+        gap: 90PX;
+
+
+
+}
+
+.container-2{
+     color: black;
+    text-align: center;
+    font-size: 20PX;
+    margin-top: 20PX;
+    margin-left: 400PX;
+
+    
+        display: inline-flex;
+        gap: 90PX;
+        float: inline-end;
+
+
+}

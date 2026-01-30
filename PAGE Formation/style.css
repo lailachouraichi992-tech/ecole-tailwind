@@ -1,0 +1,218 @@
+
+
+
+
+#container-X{
+    background-color: blue;
+
+
+    box-shadow: 20PX 30PX 20px gray ;
+    width: 80PX;
+    height: 900PX;
+    margin-left: 20PX;
+        padding-left: 30PX;
+        padding-right: 80PX;
+
+    margin-bottom:900PX;
+    
+    margin-top: 50PX;
+        float: inline-start;
+        
+
+ 
+
+   
+      
+
+
+
+}
+#h-3{
+font-size: 30PX;
+color: black;
+text-align: left;
+background-attachment: scroll;
+
+
+
+}
+
+#P-1{
+font-size: 20PX;
+color: black;
+text-align: left;
+list-style: circle;
+
+}
+
+#container-A{
+    background-color:gray;
+    box-shadow: 20PX 1PX 20px rgb(16, 88, 181);
+    width: 300PX;
+    height: 500PX;
+    float: inline-end;
+    margin: 20PX;
+    margin-left: 60PX;
+    margin-top: 50PX;
+
+
+}
+
+
+
+#container-B{
+    background-color:gray;
+
+    box-shadow: 20PX 1PX 20px rgb(16, 88, 181) ;
+    width: 300PX;
+    height: 500PX;
+    float: inline-end;
+    margin-left: 60PX;
+    margin-top: 50PX;
+ 
+
+   
+      
+
+
+
+}
+
+
+
+#container-C{
+    background-color:gray;
+
+    box-shadow: 20PX 1PX 20px rgb(16, 88, 181) ;
+    width: 300PX;
+        height: 500PX;
+
+    float: inline-start;
+    margin-left: 60PX;
+ 
+    margin-top: 50PX;
+            margin-bottom: 50PX;
+
+   
+      
+
+
+
+}
+
+
+
+#container-D{
+    background-color:gray;
+
+    box-shadow: 20PX 1PX 20px rgb(16, 88, 181) ;
+    width: 300PX;
+    height: 500PX;
+    float: inline-start;
+    margin-left: 60PX;
+    margin-top: 50PX;
+        margin-bottom: 50PX;
+
+ 
+
+   
+      
+
+
+
+}
+
+
+
+#container-E{
+    background-color:gray;
+
+    box-shadow: 20PX 1PX 20px rgb(16, 88, 181) ;
+    width: 300PX;
+    height: 500PX;
+    float: inline-start;
+    margin-left: 140PX;
+    margin-top: 50PX;
+        margin-bottom: 50PX;
+
+
+   
+      
+
+
+
+}
+
+
+
+#container-F{
+    background-color:gray;
+
+    box-shadow: 20PX 1PX 20px rgb(16, 88, 181) ;
+    width: 300PX;
+    height: 500PX;
+    float: inline-end;
+    margin-right: 80PX;
+    margin-top: 50PX;
+        margin-bottom: 50PX;
+
+ 
+
+   
+      
+
+
+
+}
+
+#image-c{
+      width: 200PX;
+    height: 900PX;
+   border: solid black 5PX ;
+   
+    margin-top: 60PX;
+
+    margin-right: 60PX;
+    margin-bottom: 50PX;
+    padding-top: 0PX;
+    margin-left: 70PX;
+    max-width: 100%;
+    height: auto;
+    float: inline-end;
+
+
+
+}
+
+
+
+#first-h{
+text-align: center;
+font-size: 30PX;
+margin-top: 50PX;
+margin-left:  50PX; 
+margin-right: 40PX;
+gap: 60PX;
+
+    
+   
+  
+
+
+}
+
+#last-p{
+
+    font-size: 30PX;
+    text-align: center;
+    margin-top: 0PX;
+    margin-left: 100PX;
+    margin-bottom: 30PX;
+    padding-top: 0PX;
+    margin-left: 60PX;
+
+   
+
+
+
+}
